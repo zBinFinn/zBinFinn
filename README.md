@@ -1,16 +1,15 @@
-## Hi there 👋
+# zBinFinn
+I mostly do Java (Minecraft), Kotlin and Rust stuff!
 
-<!--
-**zBinFinn/zBinFinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dev @ [MCDiamondFire](https://github.com/MCDiamondFire/)
 
-Here are some ideas to get you started:
+## Currently Working On:
+- [zlauncher](https://github.com/zbinfinn/zlauncher) a pure-rust minecraft launcher
+- a bevy game
+- [flang](https://github.com/zbinfinn/flang-2.0) a text language that compiles to diamondfire code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Funny Stats
+[![Red's Wakapi Stats](https://readme-stats-dusky-two.vercel.app/api/wakatime?api_domain=wakapi.dev&username=zBinFinn&langs_count=5&theme=catppuccin_mocha&custom_title=Languages%20By%20Time%20(Last%207%20Days))](https://wakapi.dev/)
+
+## Contact
+`zbinfinn` @ Discord
